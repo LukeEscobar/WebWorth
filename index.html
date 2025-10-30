@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebWorth - Your Site is Your Value</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-transition-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-text" data-page="home">WebWorth</span>
+            <div class="logo-pulse"></div>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+            <li><a href="#value" class="nav-link" data-page="value">Value</a></li>
+            <li><a href="#why-us" class="nav-link" data-page="why-us">Why Us</a></li>
+            <li><a href="#quote" class="nav-link" data-page="quote">Quote</a></li>
+            <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Pages Container -->
+    <div class="pages-container">
+        
+        <!-- Home Page -->
+        <section class="page active" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">Web</span>
+                        <span class="title-line">Worth</span>
+                    </h1>
+                    <p class="hero-slogan">Your site is your value — build it right.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" data-page="value">Discover Value</button>
+                        <button class="btn-secondary" data-page="quote">Get Quote</button>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="scroll-dot"></div>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Page -->
+        <section class="page" id="value">
+            <div class="value-container">
+                <h2 class="section-title">The Value of Your Digital Presence</h2>
+                <div class="value-grid">
+                    <div class="value-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Brand Elevation</h3>
+                        <p>Your website is your digital storefront. A well-crafted site elevates your brand perception and builds instant credibility.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon">📈</div>
+                        <h3>Business Growth</h3>
+                        <p>Every dollar invested in professional web development returns 3-5x through improved conversion rates and customer acquisition.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Customer Connection</h3>
+                        <p>Modern websites create meaningful interactions, turning visitors into customers through intuitive user experiences.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Competitive Edge</h3>
+                        <p>Stand out in your market with cutting-edge technology and design that leaves competitors behind.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Page -->
+        <section class="page" id="why-us">
+            <div class="why-container">
+                <h2 class="section-title">Why Choose WebWorth</h2>
+                <div class="features-showcase">
+                    <div class="feature-item">
+                        <div class="feature-number">01</div>
+                        <div class="feature-content">
+                            <h3>Full-Stack Expertise</h3>
+                            <p>From frontend magic to backend power, we handle every aspect of your web presence with cutting-edge technology.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-number">02</div>
+                        <div class="feature-content">
+                            <h3>Future-Proof Solutions</h3>
+                            <p>We build with tomorrow in mind, ensuring your website stays relevant and powerful as technology evolves.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-number">03</div>
+                        <div class="feature-content">
+                            <h3>Performance Obsessed</h3>
+                            <p>Lightning-fast load times, SEO optimization, and mobile-first design that converts visitors to customers.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-number">04</div>
+                        <div class="feature-content">
+                            <h3>Partnership Approach</h3>
+                            <p>We're not just developers – we're your digital growth partners, invested in your long-term success.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Page -->
+        <section class="page" id="quote">
+            <div class="quote-container">
+                <h2 class="section-title">Get Your Quote</h2>
+                <form class="quote-form">
+                    <div class="form-group">
+                        <label for="project-type">Project Type</label>
+                        <select id="project-type" name="project-type" required>
+                            <option value="">Select project type</option>
+                            <option value="ecommerce">E-Commerce (Sale of product)</option>
+                            <option value="portfolio">Portfolio (Purely Displaying Information)</option>
+                            <option value="event-scheduling">Event Scheduling</option>
+                            <option value="existing-website">Existing Website Work</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget" required>
+                                <option value="">Select budget</option>
+                                <option value="5k-10k">$5K - $10K</option>
+                                <option value="10k-25k">$10K - $25K</option>
+                                <option value="25k-50k">$25K - $50K</option>
+                                <option value="50k+">$50K+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="timeline">Timeline</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">Select timeline</option>
+                                <option value="asap">ASAP</option>
+                                <option value="1-2-months">1-2 Months</option>
+                                <option value="3-6-months">3-6 Months</option>
+                                <option value="6+-months">6+ Months</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="description">Project Description</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Tell us about your project vision..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Get My Quote</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section class="page" id="contact">
+            <div class="contact-container">
+                <h2 class="section-title">Let's Build Something Amazing</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">📧</div>
+                            <h3>Email Us</h3>
+                            <p>hello@webworth.dev</p>
+                            <p>quotes@webworth.dev</p>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">📱</div>
+                            <h3>Call Us</h3>
+                            <p>+1 (555) 123-4567</p>
+                            <p>Mon-Fri, 9AM-6PM PST</p>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">🌐</div>
+                            <h3>Follow Us</h3>
+                            <div class="social-links">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Twitter</a>
+                                <a href="#">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
